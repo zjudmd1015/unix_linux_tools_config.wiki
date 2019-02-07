@@ -8,3 +8,5 @@
 ## software
 - Visual Studio Code
 - Sublime Text
+  - [config command line 'subl'](https://kingluddite.com/sublime-text-3/opening-sublime-text-3-in-terminal-problem-and-solution)
+
